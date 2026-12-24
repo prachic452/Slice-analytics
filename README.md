@@ -65,8 +65,20 @@
 - Make better business decisions using data.
 
 
+
+---
+
+##  Dashboard Preview
+
+### Pizza Sales Analysis Dashboard
+
+![Pizza Sales Dashboard](pizza-dashboard.png.png)
+ ### best worst seller
+ 
+![best worst seller Dashboard](best-worst-seller.png.png)
+
 # Author
 
-Asha Choudhary
+Prachi Choudhary
 
 Data Analytics | Power BI | Excel | Data Visualization
