@@ -1,6 +1,6 @@
 # Slice-analytics
 # Project Overview
-- This project focuses on analyzing pizza sales data using Microsoft Power BI to gain meaningful business insights and understand sales performance.
+- This project focuses on analyzing pizza sales data using Microsoft Power BI and SQL to gain meaningful business insights and understand sales performance.
 - The interactive dashboard provides insights into total orders, revenue, pizza categories, pizza sizes, daily and monthly sales trends, and best- and worst-selling pizzas.
 - The main objective is to help businesses understand customer preferences, identify sales trends, and make data-driven decisions to improve business performance.
 - Total Records: 48,620
@@ -37,6 +37,16 @@
 - Bottom 5 pizzas by revenue
 - Bottom 5 pizzas by quantity sold
 - Bottom 5 pizzas by number of orders
+  
+  # SQL Analysis
+- Used SQL to analyse pizza sales data and answer key business questions, including:
+- Total revenue and total orders.
+- Average order value.
+- Total pizzas sold.
+- Daily and monthly sales trends.
+- Best-selling and least-selling pizzas.
+- Sales by pizza category and size.
+- Revenue contribution by category and siz
 
 # Tools & Technologies
 
@@ -46,6 +56,7 @@
 - Power Query
 - DAX (Data Analysis Expressions)
 - Data Visualization
+- SQL: Data analysis, aggregation, filtering, joins, subqueries, and business queries.
 
 # Key Objectives
 
@@ -81,4 +92,4 @@
 
 Prachi Choudhary
 
-Data Analytics | Power BI | Excel | Data Visualization
+Data Analytics | Power BI | Excel | Data Visualization | SQL
